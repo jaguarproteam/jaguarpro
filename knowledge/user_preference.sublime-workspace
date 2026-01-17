@@ -1,0 +1,297 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 130.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Conhecimento para I.A/Linear/Mapa-de-Stack-onde-cada-coisa-vive.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Conhecimento para I.A/Linear/Guia-de-Referência-para-Sub-ssues.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Conhecimento para I.A/Linear/Guia-de-Como-escrever-User-Stories.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Conhecimento para I.A/Lovable/Guia-Master-Completo-do-Lovable.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/testentbllm.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/Guia Universal de Criação de User Stories — Jaguar PRO.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Knowledge - Jaguar PRO/Roadmaps de melhorias/sops_a_criar.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Knowledge - Jaguar PRO/Gestao/notas de workflow.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/MINHAS SOPS/knwoledge-example-guide.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Comercial/# PROMPT - BUILDING PROPOSTAS.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Desenvolvimento/CONCEP2.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Desenvolvimento/CONCEP1.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Desenvolvimento/REFINUP1.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Comercial/DISCCHLV1.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Desenvolvimento/[ID=01][MASTER_PROMPT] Reunião - Acompanhamento de Sprint.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Portifolio/AGENTE DE REATIVAÇÃO DE LEADS FRIOS.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Portifolio/# 🤖 AGENTE DE COPYWRITING.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Portifolio/AGENTE DE PRODUÇÃO DE CONTEÚDO.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Portifolio/AGENTE DE ANÁLISE PREDITIVA (CRM).md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Portifolio/AGENTE DE ATENDIMENTO E AGENDAMENTO.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/Guia_DOD_Jaguar_PRO.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/JAGUAR_-_Mapa_de_Stack_v2.1_(Template_Notion).md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/JAGUAR_-_Tabela_onde_vive_o_que_v2.1.md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/PRD_Projeto_-_Jaguar_PRO_(Bruno_Eliel).md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/PRD_M1_-_Demanda_para_CRM_(Jaguar_PRO).md",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Documentos/Template_DOD_Linear.md",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# LAYOUT",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Biblioteca/CARTA DE VENDAS FINAL - AGENTES JAGUAR.md",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# 📄 BRIEFING: ONE-PAGER - AGENTES JAGUAR",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# TOM JAGUAR-JPLIKE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# TOM JP MORGAN",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# 📋 BRIEFING: SHOWCASE JAGUAR PRO (FINAL)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Jaguar Pro - Informações Registradas:",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# SLIDES DA PALESTRA",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Quero que crie os slides para uma palestra.",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# VISUAL TECNOLOGIA ORGANICA",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Reunioes Internas - Jaguar PRO/2024/10 - outubro/README.MD",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## 🎨 **PALETA DE CORES**",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Princípios de layout",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/> Crie uma ferramenta interativa que dispare emoji",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Pitch Deck SYNAPSE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/> Crie uma visualização interativa do cosmos em Th",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/### 5. Rastreabilidade",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# REGRAS DE NEGOCIO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# CRITERIOS DE ACEITE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# REQUISITOS FUNCIONAIS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# REQUISITOS NAO FUNCIONAIS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/COMPILADO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# REQUISITOS DE LAYOUT",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# REQUISITOS DE UX",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Clientes/ATIVOS/Leo Costa/Concepcao/formulario2.gdoc",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- CONTEXTO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/#  ERROS DE ANALISE EM REUNIOES DE UPSTREAM",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# FALHAS NO PROCESSO DE ANALISE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# GLOSSARIO DE TERMOS ESPECIFICOS POR EMPRESA",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- TROUBLESHOOTING I.A",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# PROTOCOLO - Carta de Boas-Vindas Jaguar PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# WORKFLOW (Transcrições → Escopo → Board)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/- SCRIPT BOAS VINDAS GRUPO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Estrutura de um Bom Pitch",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/- ANEXOS PARA DEMO CALL",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Briefing para Aplicação Web do Buffet",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ICP (Ideal Customer Profile) da Jaguar PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Proposta real da Jaguar PRO.",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Identidades Verbais:",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Roteiro de 10 perguntas QUALIFICACAO (use na 1ª",
+		"/Users/tracosales/Meu Drive (henrique@jaguarpro.io)/HUB - JAGUAR PRO/Processos Jaguar/Pipeline Comercial/discovery.md",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- COMERCIAL",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# MATRIZ DE RESPONSABILIDADES - JAGUAR PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ARMADILHA \"parecer competente\"",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/----------------- DECISION LOGS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Próximos passos práticos [28-08-2025]",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# 5 próximos passos práticos [21-09-2025]",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/----------------- PROXIMOS PASSOS INTERNOS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/📋 BRIEFING: COMUNICACAO SHOWCASE JAGUAR PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ATA - DAILY [21-08-2025]",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# PAUTA - DAILY 28-08-2025",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ATA V.1 - DAILY [28-08-2025]",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ATA V.2 - DAILY [28-08-2025]",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- DAILYS NOTES",
+		"/Users/tracosales/Desktop/teste.md",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# GUIA DE PRECIFICAÇÃO v3.0 - SETUP JAGUAR PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# GUIA DE PRECIFICAÇÃO v2.0 - SETUP JAGUAR PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ESTRATÉGIA DE PRICING - SETUP JAGUAR PRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# SUCESS FEE V.1",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# SUCESS FEE V.2",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# POLITICA DE COMISSAO — Setup (Jaguar PRO)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ONE‑PAGER — COMISSÃO DE SETUP (JAGUAR PRO)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# NOTAS FINANCEIRAS.md",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# SCORE DE COMPLEXIDADE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# DRAFT 2 PRICING JAGUAR Jaguar Full",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# DRAFT PRICING Jaguar Full",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Objetivo primário da Jaguar Care (trimestral)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Olhar “de helicóptero” o financeiro da Jaguar PR",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# OKRs (até 30:set:2025)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Playbook **Sistema Financeiro da Jaguar",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# Sistema",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/---------",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# synapse",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# namaste shioes",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# XCAR",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# SOS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# minas led",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# mais fer",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# crialezi",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# dalvonete",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# CMB",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# cedro",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# germania shoes",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# lucra mais",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/----------------- DADOS CONTRATOS",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Plano de Contas Padrão - Empresas de Tecnologia:IA",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- FINANCEIRO",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## 🚀 **GitHub + Linear + Notion = Stack PERFEITA!*",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## 🚀 **Linear - A Alternativa Moderna ao Jira**",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## 📁 **Como Criar Pastas no GitHub**",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## 📋 **ADR (Architecture Decision Records) no GitH",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/## Então vocês podem migrar TUDO para o GitHub!",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- GITHUB",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/A filosofia de \"não quebrar o fluxo do usuário\" é",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/fluxo integrado",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Você está absolutamente correto! Essa é uma falha",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/Paginação: Para bases de dados muito grandes, a pa",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/--------- USABILIDADE",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/backlog de duvidas",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/poauta discutida reuniao",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# ✅ Checklist – Reunião com Luan (Jaguar PRO)",
+		"/Users/tracosales/Library/Application Support/Sublime Text/Packages/User/# 🔄 Transformação Esperada"
+	],
+	"find":
+	{
+		"height": 38.0
+	},
+	"find_in_files":
+	{
+		"height": 98.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 24.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "user_preference.sublime-project",
+	"replace":
+	{
+		"height": 44.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": false,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 464.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
